@@ -1,0 +1,208 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Fontaine Tea — Aplikasi</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600&family=Playfair+Display:wght@600&display=swap" rel="stylesheet">
+  <style>
+    :root{--bg:#FCFAF7;--card:#FFFFFF;--accent:#8B6B3A;--accent-2:#3C6B60;--text:#1F2D25;--muted:#7A7A7A;--radius:14px;--shadow:0 8px 24px rgba(31,45,37,0.06)}
+    *{box-sizing:border-box}
+    body{margin:0;font-family:Inter,system-ui,-apple-system,'Segoe UI',Roboto,Arial;color:var(--text);background:linear-gradient(180deg,var(--bg),#F7F6F4);-webkit-font-smoothing:antialiased}
+    .wrap{max-width:1100px;margin:32px auto;padding:28px}
+    header{display:flex;align-items:center;gap:18px}
+    .logo{width:62px;height:62px;border-radius:12px;background:linear-gradient(135deg,var(--accent-2),var(--accent));display:flex;align-items:center;justify-content:center;color:#fff;font-family:'Playfair Display',serif;font-size:20px;font-weight:600;box-shadow:var(--shadow)}
+    h1{font-family:'Playfair Display',serif;font-size:28px;margin:0}
+    p.lead{color:var(--muted);margin-top:6px}
+
+    .grid{display:grid;grid-template-columns:2fr 1fr;gap:24px;margin-top:26px}
+    .card{background:var(--card);padding:20px;border-radius:var(--radius);box-shadow:var(--shadow)}
+    h2{font-family:'Playfair Display',serif;margin:0 0 12px 0}
+    .list{display:grid;gap:10px}
+
+    /* tech badges */
+    .badges{display:flex;flex-wrap:wrap;gap:8px}
+    .badge{padding:8px 12px;border-radius:999px;background:linear-gradient(90deg,rgba(60,107,96,0.06),rgba(139,107,58,0.03));border:1px solid rgba(60,107,96,0.07);font-weight:600;color:var(--accent-2)}
+
+    /* flow & erd visuals */
+    .diagram{width:100%;height:auto;border-radius:10px;overflow:auto}
+    .tiny{font-size:13px;color:var(--muted)}
+
+    footer{margin-top:26px;padding:18px;text-align:center;color:var(--muted)}
+
+    /* responsive */
+    @media (max-width:900px){.grid{grid-template-columns:1fr}}
+
+    /* subtle hover for cards */
+    .card:hover{transform:translateY(-4px);transition:transform .18s ease}
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <div class="logo">FT</div>
+      <div>
+        <h1>Fontaine Tea — Aplikasi</h1>
+        <div class="tiny">Platform mobile & web untuk pemesanan, manajemen mitra, dan edukasi teh premium</div>
+      </div>
+    </header>
+
+    <div class="grid">
+      <main>
+        <section class="card" aria-labelledby="desc">
+          <h2 id="desc">Deskripsi Aplikasi</h2>
+          <p class="tiny">Fontaine Tea App adalah aplikasi untuk pelanggan, mitra, dan distributor yang ingin mengakses katalog teh premium, memesan sampel atau produk, mengikuti seminar digital, serta mengelola akun kemitraan. Tersedia sebagai aplikasi mobile (Android/iOS) dan dashboard web untuk partner bisnis.</p>
+        </section>
+
+        <section class="card" aria-labelledby="keunggulan" style="margin-top:18px">
+          <h2 id="keunggulan">Keunggulan Aplikasi</h2>
+          <div class="list">
+            <div><strong>1. Katalog Premium</strong> — Produk dengan deskripsi rasa, asal-usul, dan rekomendasi penyajian.</div>
+            <div><strong>2. Pemesanan Mudah</strong> — Checkout cepat, opsi pengiriman B2B, dan invoice otomatis.</div>
+            <div><strong>3. Manajemen Mitra</strong> — Panel khusus mitra untuk harga khusus, tracking pesanan, dan materi marketing.</div>
+            <div><strong>4. Seminar & Edukasi</strong> — Webinar, modul e-learning, dan sertifikasi barista teh.</div>
+            <div><strong>5. Integrasi</strong> — API untuk POS, sistem logistik, dan sistem pembayaran.</div>
+          </div>
+        </section>
+
+        <section class="card" aria-labelledby="tech" style="margin-top:18px">
+          <h2 id="tech">Teknologi yang Digunakan</h2>
+          <div class="badges">
+            <div class="badge">React Native</div>
+            <div class="badge">React / Next.js</div>
+            <div class="badge">Node.js / Express</div>
+            <div class="badge">PostgreSQL</div>
+            <div class="badge">Redis</div>
+            <div class="badge">Docker</div>
+            <div class="badge">AWS (S3, RDS, ECS)</div>
+            <div class="badge">Stripe / Midtrans</div>
+          </div>
+        </section>
+
+        <section class="card" aria-labelledby="flow" style="margin-top:18px">
+          <h2 id="flow">Flowchart Aplikasi</h2>
+          <div class="tiny" style="margin-bottom:8px">Alur utama: Pengguna → Katalog → Keranjang → Checkout → Pembayaran → Konfirmasi → Pengelolaan Pesanan</div>
+
+          <!-- Simple inline SVG flowchart -->
+          <div class="diagram" role="img" aria-label="Flowchart aplikasi">
+            <svg width="100%" height="320" viewBox="0 0 1000 320" preserveAspectRatio="xMidYMid meet" xmlns="http://www.w3.org/2000/svg">
+              <defs>
+                <style>.f{fill:#fff;stroke:#d9cec0;stroke-width:2;font-family:Inter,Arial;font-size:13px}.t{fill:#1F2D25;font-weight:600;font-family:'Playfair Display',serif}</style>
+              </defs>
+              <!-- boxes -->
+              <rect x="20" y="30" rx="10" ry="10" width="150" height="50" class="f"/>
+              <text x="95" y="60" text-anchor="middle" class="t">Pengguna</text>
+
+              <rect x="220" y="30" rx="10" ry="10" width="160" height="50" class="f"/>
+              <text x="300" y="60" text-anchor="middle">Katalog</text>
+
+              <rect x="460" y="30" rx="10" ry="10" width="150" height="50" class="f"/>
+              <text x="535" y="60" text-anchor="middle">Keranjang</text>
+
+              <rect x="680" y="30" rx="10" ry="10" width="150" height="50" class="f"/>
+              <text x="755" y="60" text-anchor="middle">Checkout</text>
+
+              <rect x="900" y="30" rx="10" ry="10" width="80" height="50" class="f"/>
+              <text x="940" y="60" text-anchor="middle">Bayar</text>
+
+              <!-- arrows -->
+              <line x1="170" y1="55" x2="220" y2="55" stroke="#bfb3a4" stroke-width="2" marker-end="url(#arrow)"/>
+              <line x1="380" y1="55" x2="460" y2="55" stroke="#bfb3a4" stroke-width="2" marker-end="url(#arrow)"/>
+              <line x1="610" y1="55" x2="680" y2="55" stroke="#bfb3a4" stroke-width="2" marker-end="url(#arrow)"/>
+              <line x1="830" y1="55" x2="900" y2="55" stroke="#bfb3a4" stroke-width="2" marker-end="url(#arrow)"/>
+
+              <defs>
+                <marker id="arrow" markerWidth="10" markerHeight="10" refX="10" refY="5" orient="auto-start-reverse">
+                  <path d="M0,0 L10,5 L0,10 z" fill="#bfb3a4"/>
+                </marker>
+              </defs>
+
+              <!-- lower row: admin / mitra -->
+              <rect x="220" y="150" rx="10" ry="10" width="160" height="50" class="f"/>
+              <text x="300" y="180" text-anchor="middle">Mitra / Admin</text>
+
+              <rect x="460" y="150" rx="10" ry="10" width="150" height="50" class="f"/>
+              <text x="535" y="180" text-anchor="middle">Manajemen Pesanan</text>
+
+              <line x1="300" y1="80" x2="300" y2="150" stroke="#bfb3a4" stroke-width="2" marker-end="url(#arrow)"/>
+              <line x1="535" y1="80" x2="535" y2="150" stroke="#bfb3a4" stroke-width="2" marker-end="url(#arrow)"/>
+            </svg>
+          </div>
+        </section>
+
+        <section class="card" aria-labelledby="erd" style="margin-top:18px">
+          <h2 id="erd">ERD (Entity Relationship Diagram)</h2>
+          <div class="tiny">Sketsa ERD untuk aplikasi Fontaine Tea (pengguna, produk, pesanan, mitra, pembayaran).</div>
+
+          <div class="diagram" role="img" aria-label="ERD">
+            <!-- Simple ERD made with SVG -->
+            <svg width="100%" height="260" viewBox="0 0 1000 260" preserveAspectRatio="xMidYMid meet" xmlns="http://www.w3.org/2000/svg">
+              <style>.box{fill:#fff;stroke:#d9cec0;stroke-width:2}.title{font-family:'Playfair Display',serif;font-weight:700;font-size:13px}.attr{font-family:Inter,Arial;font-size:12px;fill:#333}</style>
+
+              <!-- Users -->
+              <rect x="30" y="20" width="220" height="120" rx="10" class="box"/>
+              <text x="140" y="40" text-anchor="middle" class="title">Users</text>
+              <text x="40" y="64" class="attr">• user_id (PK)</text>
+              <text x="40" y="84" class="attr">• name</text>
+              <text x="40" y="104" class="attr">• email</text>
+              <text x="40" y="124" class="attr">• role (customer/partner/admin)</text>
+
+              <!-- Products -->
+              <rect x="330" y="20" width="220" height="120" rx="10" class="box"/>
+              <text x="440" y="40" text-anchor="middle" class="title">Products</text>
+              <text x="340" y="64" class="attr">• product_id (PK)</text>
+              <text x="340" y="84" class="attr">• name</text>
+              <text x="340" y="104" class="attr">• price</text>
+              <text x="340" y="124" class="attr">• stock</text>
+
+              <!-- Orders -->
+              <rect x="630" y="20" width="270" height="140" rx="10" class="box"/>
+              <text x="765" y="40" text-anchor="middle" class="title">Orders</text>
+              <text x="640" y="64" class="attr">• order_id (PK)</text>
+              <text x="640" y="84" class="attr">• user_id (FK)</text>
+              <text x="640" y="104" class="attr">• total_amount</text>
+              <text x="640" y="124" class="attr">• status</text>
+              <text x="640" y="144" class="attr">• created_at</text>
+
+              <!-- relationships lines -->
+              <line x1="250" y1="80" x2="330" y2="80" stroke="#bfb3a4" stroke-width="2"/>
+              <line x1="550" y1="80" x2="630" y2="80" stroke="#bfb3a4" stroke-width="2"/>
+
+            </svg>
+          </div>
+        </section>
+
+      </main>
+
+      <aside>
+        <section class="card" aria-labelledby="target">
+          <h2 id="target">Target Pengguna</h2>
+          <ul class="tiny">
+            <li>Individual pecinta teh premium</li>
+            <li>Kafe & restoran boutique</li>
+            <li>Distributor & retailer specialty</li>
+            <li>Barista & educator teh</li>
+          </ul>
+        </section>
+
+        <section class="card" aria-labelledby="status" style="margin-top:18px">
+          <h2 id="status">Status Pengembangan</h2>
+          <div class="list tiny">
+            <div><strong>Roadmap:</strong> MVP mobile & dashboard web (Q3 2025)</div>
+            <div><strong>Fitur saat ini:</strong> Katalog, checkout dummy, panel admin awal</div>
+            <div><strong>Menerapkan:</strong> CI/CD, test otomatis, dan integrasi pembayaran</div>
+          </div>
+        </section>
+
+        <section class="card" style="margin-top:18px">
+          <h2>Kontak Tim</h2>
+          <div class="tiny">Email: hello@fontainetea.example<br>WhatsApp: +62 812-3456-7890</div>
+        </section>
+
+      </aside>
+    </div>
+
+    <footer>&copy; 2025 Fontaine Tea</footer>
+  </div>
+</body>
+</html>
